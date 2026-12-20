@@ -79,6 +79,7 @@ Then restart Claude (Code or claude.ai) and try: *"Use the algorithmic-art skill
 | playwright-skill | [playwright-skill](https://github.com/lackeyjb/playwright-skill) | Browser automation |
 | ios-simulator | [ios-simulator-skill](https://github.com/conorluddy/ios-simulator-skill) | iOS app testing |
 | ffuf-web-fuzzing | [ffuf_claude_skill](https://github.com/jthack/ffuf_claude_skill) | Security / pentesting |
+| build-rattle | [Understanding Rattle](https://github.com/Devanshupardeshi/understanding-rattle) | AI agents use 11 chapters to build full Rattle applications from a user brief. |
 
 ### Scientific & Research
 
